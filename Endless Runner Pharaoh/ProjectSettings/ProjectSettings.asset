@@ -692,11 +692,11 @@ PlayerSettings:
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
   enableDirectStorage: 0
-  cloudProjectId:
+  cloudProjectId: 04391a9a-b8b4-4fb4-95a9-2bc29c388486
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
   projectName: Endless Runner Pharaoh
-  organizationId:
+  organizationId: eslam23013314
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}

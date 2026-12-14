@@ -7,3 +7,28 @@
 /output/dstoragecore.dll
 /output/UnityCrashHandler64.exe
 /output/UnityPlayer.dll
+
+# Unity Generated Folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# IDE
+.vs/
+.idea/
+.vscode/
+
+# Visual Studio
+*.csproj
+*.sln
+*.slnx
+*.user
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
