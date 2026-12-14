@@ -35,19 +35,20 @@ Developed using **Unity** as part of a Multimedia Practical Project.
 
 *Screenshots of the gameplay will be added here.*
 
-## 🚀 Getting Started
+## 🎮 Play the Game
 
-1. Clone this repository:
+A pre-built Windows version of **Endless Runner Pharaoh** is included in the repository inside the `output/` directory.
 
-   ```bash
-   git clone YOUR_REPOSITORY_URL
-   ```
+### How to Play
+1. Download or clone the repository.
+2. Open the `output/` folder.
+3. Run `Endless Runner Pharaoh.exe`.
+4. Enjoy the game!
 
-2. Open Unity Hub.
-3. Select **Add Project from Disk**.
-4. Choose the cloned project folder.
-5. Open the project using the compatible Unity version.
-6. Open the main game scene and press **Play**.
+**Note:** Keep all files and folders inside the `output/` directory together. The executable depends on the accompanying Unity files and folders to run correctly.
+
+No Unity Editor installation is required to play the pre-built version.
+
 
 ## 🎯 Project Purpose
 
